@@ -10,7 +10,7 @@
 * 한동안은 ES5로 컴파일해야만 할 것이다.모든 적절한 브라우저에서 이용 가능한 ES6에 기댈 수 있을 때까지 말이다. **레거시 코드를 이해할 수 있게 되는 것은 중요하다.**  
 > ES6, ES7... 이 출현 되어도 기본이 되는 ES5를 아는것은 가치가 있다.
 ******
-# ES6, ES7
+### ES6, ES7
 ex6에 관련한 정리 : https://github.com/ES678/Exploring-ES6  
 * ES6 items
     * let, const and scope - http://blog.nekoromancer.kr/2016/01/26/es6-var-let-%EA%B7%B8%EB%A6%AC%EA%B3%A0-const/  
