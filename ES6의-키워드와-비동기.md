@@ -134,3 +134,5 @@ console.log('B');
 ```
 > 다음코드는 B, A순으로 출력 -> setTimeOut의 콜백은 Call stack이 아닌 event loop에 들어가기 때문
 > 실행이 오래 걸리는 코드는 setTimeOut을 이용하여 event loop에 넣는다면 너무 느리거나 멈추는 경우를 피할 수 있다
+참고문헌  
+* <a href="https://github.com/nhnent/fe.javascript/wiki/June-13-June-17,-2016"> 이벤트루프 </a> 
