@@ -18,7 +18,8 @@ Test();
 ```
 위의 코드는 2  3 을 출력한다.
 let은 block scope이기 때문에 이러한 문제점을 고칠 수 있다.
-또한 상수는 const로 쓸 수 있다.
+또한 상수는 const로 쓸 수 있다. 
+let을 babel로 돌렸을 경우 단순히 var로 바뀌는 것으로 보아 transpiling하기전에 검사하는 것으로 보인다.
 
 ## IIFEs(즉시 호출되는 함수 표현식)에서 Block으로
 ES5에서 함수를 block scope으로 제한하기 위해서는 IIFE를 사용하여야 했다.
