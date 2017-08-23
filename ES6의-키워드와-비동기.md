@@ -37,12 +37,12 @@ ex6에 관련한 정리 : https://github.com/ES678/Exploring-ES6
 	promise를 싱크 맞춰서 하는것처럼 보이게 하는것
     * Class properties
 
-#자바스크립트와 이벤트 루프  
+# 자바스크립트와 이벤트 루프  
 > 단일 스레드 기반의 언어이다 한번에 하나의 언어만 처리 가능하다   
 > 실제로는 동시에 처리하는 것처럼 보인다. 바로 이벤트루프 이용하여 동시성을 지원한다.  
 ><a href="https://www.youtube.com/watch?v=6MXRNXXgP_0">관련 영상 </a>
 
-##Javascript engine  
+## Javascript engine  
 > Rendering engine: HTML, CSS와 같은 마크 관련 코드를 웹페이지에 rendering해주는 역할  
 > Javascript engine: Javascript코드를 해석하고 실행하는 인터프린터  
 
@@ -125,7 +125,7 @@ $('.btn').click(function() { // (A)
     });
 });
 ```
-####setTimeOut(fp, 0)
+#### setTimeOut(fp, 0)
 ```javascript
 setTimeout(function() {
     console.log('A');
