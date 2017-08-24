@@ -81,7 +81,7 @@ template으로 쓰기에는 적합한지 모르겠음
 this.root.on("click",".btn",this.callback.bind(this));
 ```
 ```javascript
-this.root.on("click",".btn", e => callback(e));
+this.root.on("click",".btn", e => this.callback(e));
 ```
 
 # Import
@@ -189,7 +189,7 @@ export class Component {
     }
 
     setEvent(){
-        this.root.on("click",".btn", e => callback(e)); // arrow function
+        this.root.on("click",".btn", e => this.callback(e)); // arrow function
     }
 }
 
