@@ -152,8 +152,7 @@ module.init();
 unused 함수는 밖에서 쓰이지 않는다.  
 그 것을 webpack이 감지하여 쓰지 않는 함수는 export를 빼서 bundle된 js에 export를 시키지 않는다.
 webpack --optimize-minimize 옵션을 쓰면 bundle된 js에 코드가 들어가지 않는다  
-그리고 root와 setEvent를 private처럼 쓸수 있는 이유는
-entry.js 에서 module을 import할 때 export되는 함수만 가져 오기 때문에 (???)
+
 
 ### 컴포넌트
 
