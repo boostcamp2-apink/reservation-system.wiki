@@ -147,11 +147,10 @@ function setEvent(){ // private 처럼
 import * as module from "./module"
 module.init();
 ```
-여기서 import * as module 를 쓰는 이유는 webpack에서 지원하는 tree shake를 사용하기
+여기서 import * as module 를 쓰는 이유는 webpack에서 지원하는 tree shaking을 사용하기
 위함이다.  
 unused 함수는 밖에서 쓰이지 않는다.  
-그 것을 webpack이 감지하여 쓰지 않는 함수는 애초에
-bundle된 js 파일에 집어넣지 않는다.  
+그 것을 webpack이 감지하여 쓰지 않는 함수는 export를 빼서 bundle된 js에 export를 시키지 않는다.  
 그리고 root와 setEvent를 private처럼 쓸수 있는 이유는
 entry.js 에서 module을 import할 때 export되는 함수만 가져 오기 때문에 (???)
 
